@@ -82,7 +82,3 @@ La aplicación implementa una estrategia de cache que permite:
 - Firefox
 - Safari
 - Edge
-
-## Licencia
-
-MIT License - ver [LICENSE.md](LICENSE.md) para más detalles
